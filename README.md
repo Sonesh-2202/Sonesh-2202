@@ -148,8 +148,8 @@ I build software that solves real problems, from **local-LLM tooling** and **rea
 
 ## 🎧 On Repeat
 
-<a href="https://open.spotify.com">
-  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=YOUR_UID&cover_image=true&theme=natemoo-re&show_offline=true&background_color=0d1117&interchange=false&bar_color_cover=true" alt="Spotify now playing" />
+<a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31h73s2wqrqnwcazvyjyirmjfbbi&redirect=true">
+  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31h73s2wqrqnwcazvyjyirmjfbbi&cover_image=true&theme=natemoo-re&show_offline=true&background_color=0d1117&interchange=false&bar_color_cover=true" alt="Spotify now playing" />
 </a>
 
 </div>
