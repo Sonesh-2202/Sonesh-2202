@@ -93,6 +93,21 @@ I build software that solves real problems, from **local-LLM tooling** and **rea
 
 <br/>
 
+<!-- ═══════════════════════════ 3D SKYLINE ═══════════════════════════ -->
+<div align="center">
+
+## 🏙️ Contribution Skyline
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
+  <img alt="3D contribution skyline" src="./profile-3d-contrib/profile-night-rainbow.svg" width="95%" />
+</picture>
+
+</div>
+
+<br/>
+
 <!-- ═══════════════════════════ STATS ═══════════════════════════ -->
 <div align="center">
 
@@ -123,6 +138,19 @@ I build software that solves real problems, from **local-LLM tooling** and **rea
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sonesh-2202/Sonesh-2202/output/github-snake.svg" />
   <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Sonesh-2202/Sonesh-2202/output/github-snake-dark.svg" />
 </picture>
+
+</div>
+
+<br/>
+
+<!-- ═══════════════════════════ SPOTIFY ═══════════════════════════ -->
+<div align="center">
+
+## 🎧 On Repeat
+
+<a href="https://open.spotify.com">
+  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=YOUR_UID&cover_image=true&theme=natemoo-re&show_offline=true&background_color=0d1117&interchange=false&bar_color_cover=true" alt="Spotify now playing" />
+</a>
 
 </div>
 
