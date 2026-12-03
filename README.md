@@ -1,94 +1,98 @@
-# 👋 Hi there! I'm Sonesh
+<!-- Header Banner -->
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e293b,100:38bdf8&height=210&section=header&text=Sonesh&fontSize=72&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%20Engineer%20%E2%80%A2%20Indie%20Game%20Dev&descAlignY=62&descSize=17" alt="Sonesh Header" />
+</div>
 
-**Full-Stack Developer | AI/ML Engineer | Indie Game Developer**
+<!-- Animated Tagline -->
+<div align="center">
+  <a href="https://sonesh2202.me">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Full-Stack+Web+%26+Desktop+Apps;Engineering+Local-First+AI+%26+MCP+Systems;Crafting+3D+Experiences+in+Unreal+Engine+5;Designing+Embedded+%26+Systems+Software" alt="Typing SVG" />
+  </a>
+</div>
 
-[![GitHub](https://img.shields.io/badge/GitHub-@Sonesh--2202-181717?style=for-the-badge&logo=github)](https://github.com/Sonesh-2202)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sonesh--S--K-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sonesh-s-k-turing2202)
-[![Email](https://img.shields.io/badge/Email-sonesh2202%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sonesh2202@gmail.com)
+<br/>
 
----
+<!-- Quick Links -->
+<div align="center">
+  <a href="https://sonesh2202.me">
+    <img src="https://img.shields.io/badge/Portfolio-sonesh2202.me-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/sonesh-s-k-turing2202">
+    <img src="https://img.shields.io/badge/LinkedIn-Sonesh%20S%20K-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:sonesh2202studios@gmail.com">
+    <img src="https://img.shields.io/badge/Email-sonesh2202studios%40gmail.com-1e293b?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" />
+  </a>
+</div>
 
-## 🚀 About Me
-
-I'm a **full-stack developer and AI engineer** passionate about building innovative solutions that solve real-world problems. My work spans **web applications, machine learning systems, IoT automation, and game development**. Currently exploring **Unreal Engine 5** as an indie developer while maintaining active projects in:
-
-- 🤖 **AI/ML Systems** — Local LLM integration, semantic embeddings, intelligent automation
-- 🌐 **Web Applications** — React, full-stack architectures, real-time dashboards
-- 🎮 **Game Development** — Unreal Engine 5, gameplay mechanics, interactive experiences
-- 🏗️ **Systems Engineering** — Embedded systems, IoT, distributed protocols (ESP-NOW, MQTT)
-- 🔒 **Privacy-First Software** — Local-first processing, zero-cloud architecture
-
-**Open to:** Full-time roles, contract work, freelance projects, game development opportunities, and collaborations on open-source initiatives.
-
----
-
-## 💼 Featured Projects
-
-### 🎯 **TalentMatch** — AI Resume Screening
-Local LLM-based resume screening with semantic embeddings. Screen 5 candidates in 3 minutes. Zero cloud costs.
-
-📂 [Repo](https://github.com/Sonesh-2202/ResumeAI) | Python • Streamlit • LM Studio
+<br/>
 
 ---
 
-### 🌐 **MCP Internet Server** — Local LLM Web Integration
-22 internet tools for local LLMs. Web search, PDF reading, news, YouTube, GitHub integration. No API keys needed.
+### ⚡ About & Focus Areas
 
-📂 [Repo](https://github.com/Sonesh-2202/mcp-internet) | Python • MCP • httpx
+I build fast, privacy-first software across the stack—from **web & cross-platform desktop apps** to **local LLM tooling** and **Unreal Engine 5** prototypes. Explore my pinned repositories below or visit **[sonesh2202.me](https://sonesh2202.me)** for full case studies and demos.
+
+<details>
+<summary><b>🤖 AI & Local-First Systems</b> — <i>LLMs, MCP, and intelligent automation</i></summary>
+<br/>
+Building zero-cloud AI workflows, semantic embedding pipelines, and Model Context Protocol (MCP) integrations powered by local inference.
+</details>
+
+<details>
+<summary><b>🌐 Full-Stack & Desktop</b> — <i>React, TypeScript, Tauri, and browser extensions</i></summary>
+<br/>
+Crafting responsive web applications, lightweight native desktop tools, and client-side browser extensions with clean, custom UI.
+</details>
+
+<details>
+<summary><b>🎮 Indie Game Development</b> — <i>Unreal Engine 5 & interactive 3D</i></summary>
+<br/>
+Prototyping third-person gameplay mechanics, combat systems, and real-time environments in Unreal Engine 5.
+</details>
+
+<details>
+<summary><b>🏗️ Systems & Embedded</b> — <i>C/C++, Rust, IoT, and hardware</i></summary>
+<br/>
+Working close to the metal with ESP32, Raspberry Pi, MQTT, and distributed protocols for real-time hardware-software systems.
+</details>
 
 ---
 
-### 🎨 **FlowCraft** — Flowchart Builder
-Drag & drop diagram creator with exports to PNG, PPTX, DOCX. Dark/Light theme, undo/redo, customizable nodes.
-
-📂 [Repo](https://github.com/Sonesh-2202/Flowcraft-WebApp) | React 19 • Vite • React Flow
-
----
-
-### 🚨 **Emergency Traffic Light Preemption** — IoT System
-Real-time ambulance emergency system using ESP-NOW protocol. 3× ESP32, Raspberry Pi dashboard with MQTT.
-
-📂 [Repo](https://github.com/Sonesh-2202/Emergency-Traffic-Light-Preemption) | Arduino • ESP32 • MQTT
-
----
-
-## 🛠️ Tech Stack
-
-**Languages:** Python, JavaScript/TypeScript, C++, SQL
-
-**Web & AI:** React, Node.js, Streamlit, TensorFlow, PyTorch, LLMs
-
-**Game & 3D:** Unreal Engine 5, Three.js, Blender
-
-**Systems:** ESP32, Arduino, MQTT, Docker, Linux
-
-## 📊 Live Stats & Activity
+### 🛠️ Tech Stack
 
 <div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sonesh-2202&show_icons=true&theme=dark&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sonesh-2202&layout=compact&theme=dark&hide_border=true)
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Sonesh-2202&theme=dark&hide_border=true)](https://github.com/Sonesh-2202)
-
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,js,py,cpp,rust,react,vite,tailwind,tauri,nodejs,unreal,blender,docker,linux,arduino,git&perline=8" alt="Tech Stack" />
+  </a>
 </div>
 
 ---
 
-## 🚀 What I'm Working On
+### 📊 GitHub Telemetry
 
-- 🎮 **Unreal Engine 5** — Building indie game prototypes
-- 🤖 **AI Systems** — Advanced LLM integration & multi-agent frameworks
-- 🌐 **Full-Stack Projects** — Real-time web applications
-- 📡 **IoT & Embedded** — Connected systems & protocols
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Sonesh-2202&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&count_private=true" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sonesh-2202&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <a href="https://github.com/Sonesh-2202">
+    <img src="https://github-readme-streak-stats.herokuapp.com?user=Sonesh-2202&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak" />
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sonesh-2202&bg_color=0d1117&color=94a3b8&line=38bdf8&point=f8fafc&area=true&hide_border=true" alt="Contribution Graph" />
+</div>
 
 ---
 
-## 💬 Let's Connect!
-
-📧 **Email:** [sonesh2202@gmail.com](mailto:sonesh2202@gmail.com)  
-💼 **LinkedIn:** [Sonesh S K](https://www.linkedin.com/in/sonesh-s-k-turing2202)  
-🐙 **GitHub:** [@Sonesh-2202](https://github.com/Sonesh-2202)
-
-Open to full-time roles, freelance projects, and collaborations! ✨
+<!-- Footer -->
+<div align="center">
+  <sub>Open to full-time roles, internships, freelance projects, and open-source collaborations.</sub>
+  <br/><br/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:1e293b,100:0d1117&height=100&section=footer" alt="Footer Wave" />
+</div>
