@@ -1,153 +1,147 @@
-<!-- ==================== ANIMATED HERO BANNER ==================== -->
+<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <div align="center">
-  <img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:1e1b4b,100:38bdf8&height=230&section=header&text=SONESH&fontSize=76&fontColor=f8fafc&animation=twinkling&fontAlignY=38&desc=Full-Stack%20Engineer%20%E2%80%A2%20AI%20Systems%20%E2%80%A2%20Indie%20Game%20Dev&descAlignY=63&descSize=16](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:1e1b4b,100:38bdf8&height=230&section=header&text=SONESH&fontSize=76&fontColor=f8fafc&animation=twinkling&fontAlignY=38&desc=Full-Stack%20Engineer%20%E2%80%A2%20AI%20Systems%20%E2%80%A2%20Indie%20Game%20Dev&descAlignY=63&descSize=16)" alt="Sonesh Banner" />
-</div>
 
-<!-- ==================== ANIMATED TERMINAL PROMPT ==================== -->
-<div align="center">
-  <a href="[https://sonesh2202.me](https://sonesh2202.me)">
-    <img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=700&height=45&lines=%3E+Building+high-performance+web+%26+native+desktop+apps;%3E+Engineering+local-first+AI+%26+MCP+agent+workflows;%3E+Crafting+3D+mechanics+%26+worlds+in+Unreal+Engine+5;%3E+Designing+low-level+embedded+%26+systems+software](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=700&height=45&lines=%3E+Building+high-performance+web+%26+native+desktop+apps;%3E+Engineering+local-first+AI+%26+MCP+agent+workflows;%3E+Crafting+3D+mechanics+%26+worlds+in+Unreal+Engine+5;%3E+Designing+low-level+embedded+%26+systems+software)" alt="Animated Terminal" />
-  </a>
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:1f6feb,100:8957e5&height=260&section=header&text=Sonesh&fontSize=88&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Building%20intelligent%20systems%20%E2%80%A2%20from%20silicon%20to%20software&descSize=20&descAlignY=60&descColor=c9d1d9" width="100%" alt="Sonesh header banner" />
 
-<!-- ==================== ACTION & SOCIAL BAR ==================== -->
-<div align="center">
-  <a href="[https://sonesh2202.me](https://sonesh2202.me)">
-    <img src="[https://img.shields.io/badge/PORTFOLIO-sonesh2202.me-38bdf8?style=for-the-badge&logo=vercel&logoColor=0d1117](https://img.shields.io/badge/PORTFOLIO-sonesh2202.me-38bdf8?style=for-the-badge&logo=vercel&logoColor=0d1117)" alt="Portfolio" />
-  </a>
-  <a href="[https://www.linkedin.com/in/sonesh-s-k-turing2202](https://www.linkedin.com/in/sonesh-s-k-turing2202)">
-    <img src="[https://img.shields.io/badge/LINKEDIN-Connect-818cf8?style=for-the-badge&logo=linkedin&logoColor=0d1117](https://img.shields.io/badge/LINKEDIN-Connect-818cf8?style=for-the-badge&logo=linkedin&logoColor=0d1117)" alt="LinkedIn" />
-  </a>
-  <a href="mailto:sonesh2202studios@gmail.com">
-    <img src="[https://img.shields.io/badge/EMAIL-sonesh2202studios%40gmail.com-1e293b?style=for-the-badge&logo=gmail&logoColor=38bdf8](https://img.shields.io/badge/EMAIL-sonesh2202studios%40gmail.com-1e293b?style=for-the-badge&logo=gmail&logoColor=38bdf8)" alt="Email" />
-  </a>
-</div>
+<a href="https://sonesh2202.me">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=720&height=50&lines=Full-Stack+Developer;AI+%2F+ML+Engineer;Embedded+%26+IoT+Builder;Indie+Game+Developer+%E2%80%94+Unreal+Engine+5;Open+to+work+%E2%9C%A8" alt="Typing animation of roles" />
+</a>
 
-<div align="center">
-  <br/>
-  <img src="[https://img.shields.io/badge/STATUS-OPEN%20TO%20OPPORTUNITIES-10b981?style=flat-square&logo=statuspage&logoColor=white](https://img.shields.io/badge/STATUS-OPEN%20TO%20OPPORTUNITIES-10b981?style=flat-square&logo=statuspage&logoColor=white)" alt="Open to Work" />
-  <img src="[https://komarev.com/ghpvc/?username=Sonesh-2202&style=flat-square&color=38bdf8&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Sonesh-2202&style=flat-square&color=38bdf8&label=PROFILE+VIEWS)" alt="Profile Views" />
+<br/>
+
+<a href="https://sonesh2202.me"><img src="https://img.shields.io/badge/Portfolio-sonesh2202.me-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="mailto:sonesh2202studios@gmail.com"><img src="https://img.shields.io/badge/Email-sonesh2202studios-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/sonesh-s-k-turing2202"><img src="https://img.shields.io/badge/LinkedIn-Sonesh%20S%20K-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Sonesh-2202&label=Profile+views&color=8957e5&style=flat-square" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/Sonesh-2202?label=Followers&style=flat-square&color=1f6feb&logo=github" alt="Followers" />
+<img src="https://img.shields.io/badge/Status-Open%20to%20opportunities-2ea043?style=flat-square" alt="Open to opportunities" />
+
 </div>
 
 <br/>
 
----
+<!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
+<div align="center">
 
-### `// 01. SYSTEM PROFILE`
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=600&color=8957E5&center=true&vCenter=true&width=420&height=36&lines=%24+whoami;%24+cat+about.txt" alt="terminal" />
 
-```ts
-const sonesh = {
-  role: ["Full-Stack Developer", "AI/ML Engineer", "Indie Game Developer"],
-  location: "India (Open to Remote & Relocation)",
-  portfolio: "https://sonesh2202.me",
-  contact: "sonesh2202studios@gmail.com",
-  philosophy: "Local-first, performance-obsessed, and zero-bloat architecture.",
-  currently: {
-    building: "Cross-platform desktop tooling, local LLM agents & UE5 prototypes",
-    exploring: "Rust/Tauri native apps, MCP ecosystems & real-time 3D rendering",
-  },
-  openTo: ["Full-Time SWE / AI Roles", "Internships", "Game Dev", "Freelance"],
-};
+</div>
+
+```text
+┌──────────────────────────────────────────────────────────────────┐
+│  name       : Sonesh                                             │
+│  focus      : AI/ML • Full-Stack • Embedded/IoT • Game Dev       │
+│  philosophy : Local-first, privacy-respecting, built to ship     │
+│  currently  : Unreal Engine 5 • LLM agents • connected systems   │
+│  status     : ● open to roles, freelance & collaborations        │
+└──────────────────────────────────────────────────────────────────┘
 ```
 
-> **Explore my work:** Check out my pinned repositories below for source code, or visit **[sonesh2202.me](https://sonesh2202.me)** for live demos, interactive showcases, and full case studies.
+I build software that solves real problems, from **local-LLM tooling** and **real-time web apps** to **ESP32 mesh networks** and **game prototypes**. I care about clean architecture, privacy-first design, and details that make a product feel finished.
 
----
+> 🌐 **Want the full story?** Projects, write-ups and demos live on **[sonesh2202.me](https://sonesh2202.me)**, and the code lives in my **[repositories](https://github.com/Sonesh-2202?tab=repositories)**.
 
-### `// 02. ENGINEERING DOMAINS`
-
-<details>
-<summary><b>🤖 AI Engineering & Local-First Systems</b> — <i>LLMs, MCP, RAG & Agentic Workflows</i></summary>
 <br/>
-<ul>
-  <li>Architecting privacy-first, zero-cloud AI tools powered by local inference engines.</li>
-  <li>Building custom <b>Model Context Protocol (MCP)</b> servers, semantic embedding pipelines, and automated multi-agent systems.</li>
-</ul>
-</details>
 
-<details>
-<summary><b>🌐 Full-Stack Web & Native Desktop</b> — <i>React, TypeScript, Tauri, Rust & Extensions</i></summary>
-<br/>
-<ul>
-  <li>Developing responsive, bespoke web applications with custom motion and clean architecture.</li>
-  <li>Shipping lightweight cross-platform desktop apps (Tauri + Rust) and client-side browser extensions.</li>
-</ul>
-</details>
-
-<details>
-<summary><b>🎮 Interactive 3D & Game Development</b> — <i>Unreal Engine 5, C++ & Gameplay Systems</i></summary>
-<br/>
-<ul>
-  <li>Prototyping third-person action-survival mechanics, combat systems, AI behaviors, and interactive environments in <b>Unreal Engine 5</b>.</li>
-</ul>
-</details>
-
-<details>
-<summary><b>🏗️ Systems, Hardware & IoT</b> — <i>C/C++, ESP32, Raspberry Pi & Protocols</i></summary>
-<br/>
-<ul>
-  <li>Engineering real-time hardware-software integrations using ESP-NOW, MQTT, Linux environments, and low-level system tooling.</li>
-</ul>
-</details>
-
----
-
-### `// 03. TECH ARCHITECTURE`
-
+<!-- ═══════════════════════════ FOCUS ═══════════════════════════ -->
 <div align="center">
 
-| **Languages** | **Web & Native Desktop** |
-| :---: | :---: |
-| <img src="[https://skillicons.dev/icons?i=ts,js,py,cpp,rust,postgres](https://skillicons.dev/icons?i=ts,js,py,cpp,rust,postgres)" alt="Languages" /> | <img src="[https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,tauri,vercel](https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,tauri,vercel)" alt="Web and Desktop" /> |
+## ⚡ What I Do
 
-| **Game Dev & 3D** | **Systems, AI & DevOps** |
-| :---: | :---: |
-| <img src="[https://skillicons.dev/icons?i=unreal,threejs,blender](https://skillicons.dev/icons?i=unreal,threejs,blender)" alt="Game Dev" /> | <img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,docker,linux,arduino,git](https://skillicons.dev/icons?i=pytorch,tensorflow,docker,linux,arduino,git)" alt="Systems and AI" /> |
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <h3>🤖</h3>
+      <b>AI / ML</b><br/>
+      <sub>Local LLMs, embeddings,<br/>agents &amp; automation</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>🌐</h3>
+      <b>Full-Stack</b><br/>
+      <sub>React, Node, real-time<br/>dashboards &amp; APIs</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>📡</h3>
+      <b>Embedded &amp; IoT</b><br/>
+      <sub>ESP32, ESP-NOW, MQTT,<br/>Raspberry Pi</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>🎮</h3>
+      <b>Game Dev</b><br/>
+      <sub>Unreal Engine 5,<br/>gameplay &amp; interaction</sub>
+    </td>
+  </tr>
+</table>
 
-</div>
-
----
-
-### `// 04. CONTRIBUTION MATRIX`
-
-<!-- Automated Snake Animation (Requires the 1-time GitHub Action setup) -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/Sonesh-2202/Sonesh-2202/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Sonesh-2202/Sonesh-2202/output/github-contribution-grid-snake-dark.svg)" />
-    <source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/Sonesh-2202/Sonesh-2202/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Sonesh-2202/Sonesh-2202/output/github-contribution-grid-snake.svg)" />
-    <img alt="github contribution grid snake animation" src="[https://raw.githubusercontent.com/Sonesh-2202/Sonesh-2202/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Sonesh-2202/Sonesh-2202/output/github-contribution-grid-snake-dark.svg)" />
-  </picture>
-</div>
-
----
-
-### `// 05. LIVE TELEMETRY`
-
-<div align="center">
-  <img height="175" src="[https://github-readme-stats.vercel.app/api?username=Sonesh-2202&show_icons=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=818cf8&text_color=cbd5e1&count_private=true](https://github-readme-stats.vercel.app/api?username=Sonesh-2202&show_icons=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=818cf8&text_color=cbd5e1&count_private=true)" alt="GitHub Stats" />
-  <img height="175" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sonesh-2202&layout=compact&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=cbd5e1](https://github-readme-stats.vercel.app/api/top-langs/?username=Sonesh-2202&layout=compact&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=cbd5e1)" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <a href="[https://github.com/Sonesh-2202](https://github.com/Sonesh-2202)">
-    <img src="[https://streak-stats.demolab.com?user=Sonesh-2202&hide_border=true&background=0d1117&ring=38bdf8&fire=818cf8&currStreakLabel=38bdf8&sideLabels=cbd5e1&dates=64748b&stroke=1e293b](https://streak-stats.demolab.com?user=Sonesh-2202&hide_border=true&background=0d1117&ring=38bdf8&fire=818cf8&currStreakLabel=38bdf8&sideLabels=cbd5e1&dates=64748b&stroke=1e293b)" alt="GitHub Streak" />
-  </a>
 </div>
 
 <br/>
 
+<!-- ═══════════════════════════ TECH STACK ═══════════════════════════ -->
 <div align="center">
-  <img width="96%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Sonesh-2202&bg_color=0d1117&color=94a3b8&line=38bdf8&point=818cf8&area=true&area_color=1e1b4b&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Sonesh-2202&bg_color=0d1117&color=94a3b8&line=38bdf8&point=818cf8&area=true&area_color=1e1b4b&hide_border=true)" alt="Contribution Activity Graph" />
+
+## 🛠️ Tech Stack
+
+<img src="https://skillicons.dev/icons?i=py,js,ts,cpp,react,vite,nodejs,flask&theme=dark" alt="Languages and web" /><br/>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,unreal,threejs,blender&theme=dark" alt="AI and 3D" /><br/>
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,docker,linux,git,github&theme=dark" alt="Systems and tools" />
+
 </div>
 
----
+<br/>
 
-<!-- ==================== FOOTER ==================== -->
+<!-- ═══════════════════════════ STATS ═══════════════════════════ -->
 <div align="center">
-  <h3>Let's build something ambitious.</h3>
-  <a href="[https://sonesh2202.me](https://sonesh2202.me)">🌐 Website</a> &nbsp;•&nbsp;
-  <a href="mailto:sonesh2202studios@gmail.com">📧 Email</a> &nbsp;•&nbsp;
-  <a href="[https://www.linkedin.com/in/sonesh-s-k-turing2202](https://www.linkedin.com/in/sonesh-s-k-turing2202)">💼 LinkedIn</a>
-  <br/><br/>
-  <img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,55:1e1b4b,100:0d1117&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,55:1e1b4b,100:0d1117&height=110&section=footer)" alt="Footer Wave" />
+
+## 📊 GitHub Analytics
+
+<a href="https://github.com/Sonesh-2202">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Sonesh-2202&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true&include_all_commits=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sonesh-2202&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8" alt="Top languages" />
+</a>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=Sonesh-2202&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak" height="170" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sonesh-2202&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&area_color=1f6feb&hide_border=true&radius=10" alt="Contribution activity graph" width="95%" />
+
+</div>
+
+<br/>
+
+<!-- ═══════════════════════════ SNAKE ═══════════════════════════ -->
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sonesh-2202/Sonesh-2202/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sonesh-2202/Sonesh-2202/output/github-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Sonesh-2202/Sonesh-2202/output/github-snake-dark.svg" />
+</picture>
+
+</div>
+
+<br/>
+
+<!-- ═══════════════════════════ CONNECT ═══════════════════════════ -->
+<div align="center">
+
+## 🤝 Let's Build Something
+
+<sub>Full-time roles • Contract & freelance • Game dev • Open-source collaborations</sub>
+
+<br/><br/>
+
+<a href="https://sonesh2202.me"><img src="https://img.shields.io/badge/🌐%20Visit%20my%20website-1f6feb?style=for-the-badge" alt="Website" /></a>
+<a href="mailto:sonesh2202studios@gmail.com"><img src="https://img.shields.io/badge/📧%20Get%20in%20touch-8957e5?style=for-the-badge" alt="Email" /></a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957e5,60:1f6feb,100:0d1117&height=120&section=footer" width="100%" alt="footer" />
+
 </div>
